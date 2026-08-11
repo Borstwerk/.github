@@ -6,11 +6,11 @@ BorstWerk entwickelt kleine, lokale Softwarewerkzeuge für Kleinstunternehmen, S
 
 ## Werkzeuge
 
-### BorstWerk E-Rechnung
+### [BorstWerk E-Rechnung](https://github.com/Borstwerk/E-Rechnung)
 
 Erzeugt aus vorhandenen PDF-Rechnungen strukturierte ZUGFeRD-/Factur-X-Rechnungen für Windows.
 
-**Status:** Version 0.1.0 veröffentlicht.
+**Status:** Version 0.1.0 veröffentlicht. [Zum Projekt und Download](https://github.com/Borstwerk/E-Rechnung)
 
 ### BorstWerk GoBD-Doku
 
