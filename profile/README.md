@@ -10,7 +10,7 @@ BorstWerk entwickelt kleine, lokale Softwarewerkzeuge für Kleinstunternehmen, S
 
 Erzeugt aus vorhandenen PDF-Rechnungen strukturierte ZUGFeRD-/Factur-X-Rechnungen für Windows.
 
-**Status:** in Entwicklung
+**Status:** Version 0.1.0 veröffentlicht.
 
 ### BorstWerk GoBD-Doku
 
