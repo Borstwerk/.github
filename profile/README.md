@@ -1,25 +1,51 @@
 # BorstWerk
 
-**Kostenlose Werkzeuge für kleine Unternehmen.**
+> **Kleine Werkzeuge für echte Probleme.**
 
-BorstWerk entwickelt kleine, lokale Softwarewerkzeuge für Kleinstunternehmen, Selbstständige und Vereine. Im Mittelpunkt stehen Aufgaben, die im betrieblichen Alltag notwendig sind, aber keine große Softwareplattform brauchen sollten.
+BorstWerk entstand aus konkreten Aufgaben im eigenen Alltag und im Umfeld von Familie und Freunden. Für manche dieser Aufgaben gab es bereits große Plattformen, Abonnements oder spezialisierte Programme – aber nicht unbedingt ein kleines Werkzeug, das einfach genau das erledigt, was gebraucht wurde.
 
-## Werkzeuge
+Also entstanden eigene Lösungen.
+
+Aus einzelnen privaten Projekten wurde mit der Zeit BorstWerk: eine Sammlung eigenständiger Werkzeuge und Arbeitsmodelle für reale Probleme. Nicht alles richtet sich an dieselbe Zielgruppe. Gemeinsam ist den Projekten vielmehr die Idee, eine Aufgabe möglichst verständlich, nachvollziehbar und ohne unnötige Abhängigkeiten zu lösen.
+
+> **Nicht jede Aufgabe braucht eine Plattform. Manchmal braucht sie einfach ein Werkzeug.**
+
+## Grundidee
+
+Für BorstWerk gelten einige einfache Leitgedanken:
+
+- die konkrete Aufgabe kommt vor der möglichst langen Funktionsliste;
+- lokale Verarbeitung hat Vorrang, wenn eine Cloud für die Aufgabe keinen echten Vorteil bringt;
+- kein Benutzerkonto, wenn keines gebraucht wird;
+- keine Werbung und keine Telemetrie;
+- Grenzen und bekannte Schwächen werden dokumentiert statt versteckt;
+- ein kleines Werkzeug muss nicht künstlich zu einer Plattform wachsen;
+- veröffentlichte Werkzeuge und Projektmaterialien sollen kostenlos und offen nutzbar sein.
+
+Nicht jeder Punkt passt technisch zu jedem Projekt gleich. Die jeweilige Aufgabe bestimmt die konkrete Lösung.
+
+## Projekte
 
 ### [BorstWerk E-Rechnung](https://github.com/Borstwerk/E-Rechnung)
 
-Erzeugt aus vorhandenen PDF-Rechnungen strukturierte ZUGFeRD-/Factur-X-Rechnungen für Windows.
+Ein lokales Windows-Werkzeug für kleine Unternehmen, Selbstständige und Vereine. Es erzeugt aus bereits vorhandenen PDF-Rechnungen strukturierte ZUGFeRD-/Factur-X-E-Rechnungen.
 
-**Status:** Version 0.1.0 veröffentlicht. [Zum Projekt und Download](https://github.com/Borstwerk/E-Rechnung)
+**Status:** Version 0.2.0 veröffentlicht. [Zum Projekt und Download](https://github.com/Borstwerk/E-Rechnung)
 
 ### BorstWerk GoBD-Doku
 
-Unterstützt kleine Unternehmen dabei, ihre tatsächlichen steuerlich relevanten Verfahren strukturiert und versioniert zu dokumentieren und daraus eine Verfahrensdokumentation zu erstellen.
+Unterstützt kleine Unternehmen dabei, ihre tatsächlich eingesetzten steuerlich relevanten Verfahren strukturiert zu erfassen und daraus eine nachvollziehbare, versionierte Verfahrensdokumentation zu erzeugen.
 
-**Status:** in Entwicklung
+**Status:** in Entwicklung.
 
-## Grundsätzlich
+### KI-Regeln
 
-Die Werkzeuge bleiben eigenständig nutzbar, verarbeiten Geschäftsdaten standardmäßig lokal und kommen ohne Benutzerkonto, Werbung oder Telemetrie aus.
+Ein allgemeiner Werkzeugkasten für Menschen, die generative KI für konkrete Aufgaben einsetzen möchten, ohne zuerst selbst tief in Prompt Engineering, Agentensysteme oder einzelne KI-Werkzeuge einsteigen zu müssen. Der Ausgangspunkt ist ein reales Problem; die passende Arbeitsweise wird daraus abgeleitet.
 
-BorstWerk ist ein privates, nicht-kommerzielles Open-Source-Projekt.
+**Status:** systematisch in Entwicklung; öffentliche Veröffentlichung in Vorbereitung.
+
+## Projektcharakter
+
+BorstWerk ist ein **privates, nicht-kommerzielles Projekt**. Es gibt keine kostenpflichtigen Leistungen oder Supportverträge.
+
+Werkzeuge und Projektmaterialien werden als Open Source veröffentlicht, wenn der jeweilige Stand dafür freigegeben ist. Jedes Projekt bleibt fachlich und technisch eigenständig; BorstWerk ist die gemeinsame Werkbank dahinter.
