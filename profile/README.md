@@ -30,7 +30,7 @@ Nicht jeder Punkt passt technisch zu jedem Projekt gleich. Die jeweilige Aufgabe
 
 Ein lokales Windows-Werkzeug für kleine Unternehmen, Selbstständige und Vereine. Es erzeugt aus bereits vorhandenen PDF-Rechnungen strukturierte ZUGFeRD-/Factur-X-E-Rechnungen.
 
-**Status:** Version 0.2.0 veröffentlicht. [Zum Projekt und Download](https://github.com/Borstwerk/E-Rechnung)
+**Status:** Version 0.3.0 veröffentlicht. [Zum Download](https://github.com/Borstwerk/E-Rechnung/releases/latest)
 
 ### [Anleitungen](https://github.com/Borstwerk/Anleitungen)
 
@@ -38,11 +38,17 @@ FL Studio lernen durch Ausprobieren: 15 Stationen vom ersten Beat bis zum Mashup
 
 **Status:** Version 1.0.0 veröffentlicht. [ZIP herunterladen](https://github.com/Borstwerk/Anleitungen/releases/latest/download/FL-Studio-Anleitungen.zip)
 
-### KI-Regeln
+### [Sokrates' Teich](https://github.com/Borstwerk/Sokrates-Teich)
+
+Eine Offline-Webseite für Kinder mit selektivem Mutismus und die Erwachsenen um sie herum. Mit der Schildkröte Sokrates zeigen Kinder Gefühle ohne Worte und sammeln kleine Mut-Schritte. Sie ist keine Therapie und ersetzt keine Fachleute.
+
+**Status:** Version 2.1.1 veröffentlicht. [Zum Projekt](https://github.com/Borstwerk/Sokrates-Teich)
+
+### [KI-Regeln](https://github.com/Borstwerk/KI-Regeln)
 
 Ein allgemeiner Werkzeugkasten für Menschen, die generative KI für konkrete Aufgaben einsetzen möchten, ohne zuerst selbst tief in Prompt Engineering, Agentensysteme oder einzelne KI-Werkzeuge einsteigen zu müssen. Der Ausgangspunkt ist ein reales Problem; die passende Arbeitsweise wird daraus abgeleitet.
 
-**Status:** systematisch in Entwicklung; öffentliche Veröffentlichung in Vorbereitung.
+**Status:** öffentlich, experimentell und in aktiver Entwicklung. [Einstieg auf Deutsch](https://github.com/Borstwerk/KI-Regeln/blob/main/START-HIER.md)
 
 ## Projektcharakter
 
