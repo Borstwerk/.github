@@ -32,11 +32,11 @@ Ein lokales Windows-Werkzeug für kleine Unternehmen, Selbstständige und Verein
 
 **Status:** Version 0.2.0 veröffentlicht. [Zum Projekt und Download](https://github.com/Borstwerk/E-Rechnung)
 
-### BorstWerk GoBD-Doku
+### [Anleitungen](https://github.com/Borstwerk/Anleitungen)
 
-Unterstützt kleine Unternehmen dabei, ihre tatsächlich eingesetzten steuerlich relevanten Verfahren strukturiert zu erfassen und daraus eine nachvollziehbare, versionierte Verfahrensdokumentation zu erzeugen.
+FL Studio lernen durch Ausprobieren: 15 Stationen vom ersten Beat bis zum Mashup, jede mit einem spielbaren 3D-Gerät. Läuft offline im Browser, ohne Installation und ohne Anmeldung.
 
-**Status:** in Entwicklung.
+**Status:** Version 1.0.0 veröffentlicht. [ZIP herunterladen](https://github.com/Borstwerk/Anleitungen/releases/latest/download/FL-Studio-Anleitungen.zip)
 
 ### KI-Regeln
 
