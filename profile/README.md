@@ -34,7 +34,7 @@ Aus einer vorhandenen PDF-Rechnung eine strukturierte elektronische Rechnung im 
 
 Manche Dinge versteht man am besten, wenn man sie selbst ausprobiert.
 
-Den Anfang macht ein interaktiver Einstieg in die Musikproduktion mit FL Studio. An 15 Lernstationen kannst du mit spielbaren 3D-Geräten experimentieren. Mit jeder abgeschlossenen Station wächst dein eigener Song. Der Kurs läuft offline im Browser.
+Zwei Kurse sind drin. In „FL Studio“ experimentierst du an 15 Stationen mit spielbaren 3D-Geräten, und mit jeder abgeschlossenen Station wächst dein eigener Song. In „Auflegen lernen“ führen dich neun Stationen vom leeren DJ-Pult bis zum ersten eigenen Set, egal mit welchem DJ-Programm. Beide laufen offline im Browser.
 
 **Für neugierige Menschen, die etwas Neues lernen möchten.**
 
