@@ -1,57 +1,88 @@
 # BorstWerk
 
-> **Kleine Werkzeuge für echte Probleme.**
+### Kleine Werkzeuge für echte Probleme.
 
-BorstWerk entstand aus konkreten Aufgaben im eigenen Alltag und im Umfeld von Familie und Freunden. Für manche dieser Aufgaben gab es bereits große Plattformen, Abonnements oder spezialisierte Programme – aber nicht unbedingt ein kleines Werkzeug, das einfach genau das erledigt, was gebraucht wurde.
+Man möchte etwas erledigen, sucht nach einer passenden Lösung und findet jede Menge Software, die viel mehr kann, als man eigentlich braucht. Manchmal braucht man dafür ein Abonnement, manchmal ein Benutzerkonto und manchmal einfach zu viel Geduld.
 
-Also entstanden eigene Lösungen.
+Also entstehen hier eigene Lösungen.
 
-Aus einzelnen privaten Projekten wurde mit der Zeit BorstWerk: eine Sammlung eigenständiger Werkzeuge und Arbeitsmodelle für reale Probleme. Nicht alles richtet sich an dieselbe Zielgruppe. Gemeinsam ist den Projekten vielmehr die Idee, eine Aufgabe möglichst verständlich, nachvollziehbar und ohne unnötige Abhängigkeiten zu lösen.
+Manche davon erleichtern den Alltag, andere helfen beim Lernen oder entstehen aus dem Wunsch, einem Menschen im eigenen Umfeld zu helfen.
 
 > **Nicht jede Aufgabe braucht eine Plattform. Manchmal braucht sie einfach ein Werkzeug.**
 
-## Grundidee
+## Der Kopf hinter BorstWerk
 
-Für BorstWerk gelten einige einfache Leitgedanken:
+Mein Name ist Rainer Rohde. Ich bin neugierig, probiere gerne neue Technologien aus und habe eine gewisse Schwäche für Probleme, bei denen ich mir denke: „Das muss doch auch einfacher gehen.“
 
-- die konkrete Aufgabe kommt vor der möglichst langen Funktionsliste;
-- lokale Verarbeitung hat Vorrang, wenn eine Cloud für die Aufgabe keinen echten Vorteil bringt;
-- kein Benutzerkonto, wenn keines gebraucht wird;
-- keine Werbung und keine Telemetrie;
-- Grenzen und bekannte Schwächen werden dokumentiert statt versteckt;
-- ein kleines Werkzeug muss nicht künstlich zu einer Plattform wachsen;
-- veröffentlichte Werkzeuge und Projektmaterialien sollen kostenlos und offen nutzbar sein.
+Mich interessiert, wie Dinge funktionieren, warum sie manchmal nicht funktionieren und was man daran verbessern kann.
 
-Nicht jeder Punkt passt technisch zu jedem Projekt gleich. Die jeweilige Aufgabe bestimmt die konkrete Lösung.
+Aus dieser Neugier entstehen kleine Experimente, aus manchen Experimenten werden Projekte und aus einigen Projekten schließlich Werkzeuge, die vielleicht auch anderen Menschen helfen.
 
-## Projekte
+Genau dafür gibt es BorstWerk.
 
-### [BorstWerk E-Rechnung](https://github.com/Borstwerk/E-Rechnung)
+## Die Werkzeuge
 
-Ein lokales Windows-Werkzeug für kleine Unternehmen, Selbstständige und Vereine. Es erzeugt aus bereits vorhandenen PDF-Rechnungen strukturierte ZUGFeRD-/Factur-X-E-Rechnungen.
+### 🧾 [E-Rechnung](https://github.com/Borstwerk/E-Rechnung)
 
-**Status:** Version 0.3.0 veröffentlicht. [Zum Download](https://github.com/Borstwerk/E-Rechnung/releases/latest)
+Aus einer vorhandenen PDF-Rechnung eine strukturierte elektronische Rechnung im Format ZUGFeRD/Factur-X erstellen. Das Windows-Programm verarbeitet die Rechnungsdaten lokal auf deinem Rechner.
 
-### [Anleitungen](https://github.com/Borstwerk/Anleitungen)
+**Für Selbstständige, kleine Unternehmen und Vereine.**
 
-FL Studio lernen durch Ausprobieren: 15 Stationen vom ersten Beat bis zum Mashup, jede mit einem spielbaren 3D-Gerät. Läuft offline im Browser, ohne Installation und ohne Anmeldung.
+[Zum Projekt](https://github.com/Borstwerk/E-Rechnung) · [Herunterladen](https://github.com/Borstwerk/E-Rechnung/releases/latest)
 
-**Status:** Version 1.0.0 veröffentlicht. [ZIP herunterladen](https://github.com/Borstwerk/Anleitungen/releases/latest/download/FL-Studio-Anleitungen.zip)
+### 🎹 [Anleitungen](https://github.com/Borstwerk/Anleitungen)
 
-### [Sokrates' Teich](https://github.com/Borstwerk/Sokrates-Teich)
+Manche Dinge versteht man am besten, wenn man sie selbst ausprobiert.
 
-Eine Offline-Webseite für Kinder mit selektivem Mutismus und die Erwachsenen um sie herum. Mit der Schildkröte Sokrates zeigen Kinder Gefühle ohne Worte und sammeln kleine Mut-Schritte. Sie ist keine Therapie und ersetzt keine Fachleute.
+Den Anfang macht ein interaktiver Einstieg in die Musikproduktion mit FL Studio. An 15 Lernstationen kannst du mit spielbaren 3D-Geräten experimentieren. Mit jeder abgeschlossenen Station wächst dein eigener Song. Der Kurs läuft offline im Browser.
 
-**Status:** Version 2.1.1 veröffentlicht. [Zum Projekt](https://github.com/Borstwerk/Sokrates-Teich)
+**Für neugierige Menschen, die etwas Neues lernen möchten.**
 
-### [KI-Regeln](https://github.com/Borstwerk/KI-Regeln)
+[Zum Projekt](https://github.com/Borstwerk/Anleitungen) · [Herunterladen](https://github.com/Borstwerk/Anleitungen/releases/latest)
 
-Ein allgemeiner Werkzeugkasten für Menschen, die generative KI für konkrete Aufgaben einsetzen möchten, ohne zuerst selbst tief in Prompt Engineering, Agentensysteme oder einzelne KI-Werkzeuge einsteigen zu müssen. Der Ausgangspunkt ist ein reales Problem; die passende Arbeitsweise wird daraus abgeleitet.
+### 🐢 [Sokrates’ Teich](https://github.com/Borstwerk/Sokrates-Teich)
 
-**Status:** öffentlich, experimentell und in aktiver Entwicklung. [Einstieg auf Deutsch](https://github.com/Borstwerk/KI-Regeln/blob/main/START-HIER.md)
+Eine kleine interaktive Welt für Kinder mit selektivem Mutismus. Gemeinsam mit der Schildkröte Sokrates können Kinder entdecken, was in ihnen passiert, Gefühle ohne Worte ausdrücken und kleine mutige Schritte sammeln.
 
-## Projektcharakter
+Das Projekt entstand aus einer persönlichen Motivation. Die Anwendung ersetzt keine Therapie.
 
-BorstWerk ist ein **privates, nicht-kommerzielles Projekt**. Es gibt keine kostenpflichtigen Leistungen oder Supportverträge.
+**Für Kinder, Eltern und pädagogische Begleitpersonen.**
 
-Werkzeuge und Projektmaterialien werden als Open Source veröffentlicht, wenn der jeweilige Stand dafür freigegeben ist. Jedes Projekt bleibt fachlich und technisch eigenständig; BorstWerk ist die gemeinsame Werkbank dahinter.
+[Zum Projekt](https://github.com/Borstwerk/Sokrates-Teich)
+
+### 🧠 [KI-Regeln](https://github.com/Borstwerk/KI-Regeln)
+
+Wie lässt sich künstliche Intelligenz sinnvoll einsetzen? Wie lassen sich Ergebnisse überprüfen und gute Arbeitsweisen wiederverwenden?
+
+KI-Regeln ist ein wachsender, experimenteller Werkzeugkasten aus Methoden, Arbeitsabläufen und spezialisierten Fähigkeiten für die Zusammenarbeit mit KI.
+
+**Für Menschen, die mehr aus der Zusammenarbeit mit künstlicher Intelligenz herausholen möchten.**
+
+[Zum Projekt](https://github.com/Borstwerk/KI-Regeln) · [Deutschsprachiger Einstieg](https://github.com/Borstwerk/KI-Regeln/blob/main/START-HIER.md)
+
+## Wie BorstWerk entsteht
+
+Künstliche Intelligenz spielt bei BorstWerk eine wichtige Rolle. Ich nutze sie unter anderem für Recherche, Konzeption, Programmierung, Gestaltung, Dokumentation und Qualitätssicherung.
+
+Besonders spannend finde ich dabei die Frage, wie sich aus einer ersten Idee durch gemeinsames Nachdenken, kritisches Hinterfragen und wiederholtes Ausprobieren eine brauchbare Lösung entwickeln lässt.
+
+Welche Probleme ich angehe, welche Anforderungen ein Projekt erfüllen soll und wann eine Lösung veröffentlicht wird, entscheide ich selbst. Dabei gehören Fehlversuche genauso zur Entwicklung wie funktionierende Ergebnisse.
+
+Die Erfahrungen daraus fließen wiederum in den Werkzeugkasten KI-Regeln ein.
+
+## Was mir wichtig ist
+
+- **Praktischer Nutzen.** Jedes Projekt beginnt mit einem konkreten Problem oder einer persönlichen Idee.
+- **Einfachheit.** So viel Funktionalität wie nötig, so wenig Komplexität wie möglich.
+- **Datenschutz.** Daten sollen möglichst dort bleiben, wo sie entstehen.
+- **Unabhängigkeit.** Möglichst wenige externe Dienste und unnötige Abhängigkeiten.
+- **Transparenz.** Bekannte Grenzen, Fehler und Unsicherheiten dokumentiere ich offen.
+- **Zugänglichkeit.** Die veröffentlichten Projekte sollen kostenlos und offen nutzbar sein.
+
+## Über BorstWerk
+
+BorstWerk ist ein privates, nicht kommerzielles Projekt. Es gibt keine Werbung, keine kostenpflichtigen Leistungen und keine Supportverträge.
+
+Die Projekte entstehen in meiner Freizeit und entwickeln sich mit meinen Interessen, Erfahrungen und den Rückmeldungen der Menschen weiter, die sie nutzen.
+
+Wenn eines dieser Werkzeuge jemandem Zeit spart, etwas verständlicher macht oder einfach Freude bereitet, hat es seinen Zweck erfüllt.
