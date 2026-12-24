@@ -12,7 +12,7 @@ Manche davon erleichtern den Alltag, andere helfen beim Lernen oder entstehen au
 
 ## Der Kopf hinter BorstWerk
 
-Mein Name ist Rainer Rohde. Ich bin neugierig, probiere gerne neue Technologien aus und habe eine gewisse Schwäche für Probleme, bei denen ich mir denke: „Das muss doch auch einfacher gehen.“
+Mein Name ist Rainer. Ich bin neugierig, probiere gerne neue Technologien aus und habe eine gewisse Schwäche für Probleme, bei denen ich mir denke: „Das muss doch auch einfacher gehen.“
 
 Mich interessiert, wie Dinge funktionieren, warum sie manchmal nicht funktionieren und was man daran verbessern kann.
 
@@ -38,7 +38,7 @@ Den Anfang macht ein interaktiver Einstieg in die Musikproduktion mit FL Studio.
 
 **Für neugierige Menschen, die etwas Neues lernen möchten.**
 
-[Zum Projekt](https://github.com/Borstwerk/Anleitungen) · [Herunterladen](https://github.com/Borstwerk/Anleitungen/releases/latest)
+[Zum Projekt](https://github.com/Borstwerk/Anleitungen) · [Herunterladen](https://github.com/Borstwerk/Anleitungen/archive/refs/heads/main.zip)
 
 ### 🐢 [Sokrates’ Teich](https://github.com/Borstwerk/Sokrates-Teich)
 
