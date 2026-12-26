@@ -30,6 +30,16 @@ Aus einer vorhandenen PDF-Rechnung eine strukturierte elektronische Rechnung im 
 
 [Zum Projekt](https://github.com/Borstwerk/E-Rechnung) · [Herunterladen](https://github.com/Borstwerk/E-Rechnung/releases/latest)
 
+### 🌱 [Beetzeit](https://github.com/Borstwerk/Beetzeit)
+
+Ein Gemüsebeet planen, ohne sich mit Pflanzen auszukennen. Du tippst an, was du gern isst, und Beetzeit füllt dein Beet für das ganze Jahr. Danach siehst du in 3D, wie es wächst, und liest zu jeder Aufgabe, was zu tun ist.
+
+Beetzeit merkt sich auch, was in den Jahren davor im Boden stand, und richtet die Termine nach dem Frühling in deiner Gegend. Es läuft offline im Browser, ohne Konto und ohne Abo. Die erste Version ist frisch veröffentlicht, Rückmeldungen helfen sehr.
+
+**Für alle mit Hochbeet, Garten oder Balkon, auch ganz ohne Vorwissen.**
+
+[Zum Projekt](https://github.com/Borstwerk/Beetzeit) · [Herunterladen](https://github.com/Borstwerk/Beetzeit/releases/latest/download/Beetzeit.zip)
+
 ### 🎹 [Anleitungen](https://github.com/Borstwerk/Anleitungen)
 
 Manche Dinge versteht man am besten, wenn man sie selbst ausprobiert.
