@@ -78,8 +78,6 @@ Besonders spannend finde ich dabei die Frage, wie sich aus einer ersten Idee dur
 
 Welche Probleme ich angehe, welche Anforderungen ein Projekt erfüllen soll und wann eine Lösung veröffentlicht wird, entscheide ich selbst. Dabei gehören Fehlversuche genauso zur Entwicklung wie funktionierende Ergebnisse.
 
-Die Erfahrungen daraus fließen wiederum in den Werkzeugkasten KI-Regeln ein.
-
 ## Was mir wichtig ist
 
 - **Praktischer Nutzen.** Jedes Projekt beginnt mit einem konkreten Problem oder einer persönlichen Idee.
